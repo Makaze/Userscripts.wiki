@@ -19,6 +19,8 @@ You will have to learn some HTML to use this with Rich Text mode. Sorry, but the
   
 **_Options:_**  
   
+>> **\*\*Use [`Makaze Scripts Options Menu`](http://serenesforest.net/forums/index.php?showtopic=46581&page=6#entry3034644) to edit options.\*\***  
+  
 >**Name:** _`ipb_template_auto_apply`_   
 >**Type:** _`Boolean`_   
 >**Description:** <span style="font-family: Consolas, 'Ubuntu Mono', helvetica, arial, sans-serif;">_Automatically apply the post style._</span>  
