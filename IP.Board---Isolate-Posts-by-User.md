@@ -6,6 +6,6 @@ Click 'All' next to the post number at the top right of a post to isolate from w
 
 **_Images:_**
 
-![alt](http://i.minus.com/iQpXRZbUdF0te.png "Image 1")
+!['Who posted in' list](http://i.imgur.com/zSZVTSc.png)
 
-![alt](http://i.minus.com/ibu7qkQpdt3exV.png "Image 2")
+![Post button](http://i.imgur.com/poWZuMY.png)
