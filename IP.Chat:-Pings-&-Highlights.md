@@ -48,7 +48,7 @@ _**Options:**_
 >**Name:** `ipc_audible_ping_file`  
 >**Type:** `String`  
 >**Description:** _Sound file to play when audibly pinged._  
->**Default:** `https://dl.dropboxus...4/Saved_FE7.mp3`  
+>**Default:** [`https://dl.dropboxusercontent.com/u/45569424/Saved_FE7.mp3`](https://dl.dropboxusercontent.com/u/45569424/Saved_FE7.mp3)
 >  
 >**Name:** `ipc_highlight_pings`  
 >**Type:** `Boolean`  
