@@ -1,71 +1,36 @@
-A concise dice simulator for IP.Chat with an editable key.  
+Changes images to text in IP.Chat.  
   
-**Syntax:** `!roll <quantity of dice>d<sides on dice>[<+-*/>modifier]` - e.g. `!roll 2d20`, `!roll 2d20*2+101`  
+_**Options:**_  
   
-_**Options:**_   
-   
->> **\*\*Use [`Makaze Scripts Options Menu`](http://serenesforest.net/forums/index.php?showtopic=46581&page=6#entry3034644) to edit options.\*\***   
+>> **\*\*Use [`Makaze Scripts Options Menu`](http://serenesforest.net/forums/index.php?showtopic=46581&page=6#entry3034644) to edit options.\*\***  
   
->**Name:** `dice_concise_key`  
->**Type:** `String`  
->**Description:** _The key used to trigger rolls._  
->**Default:** `!ROLL`  
+>**Name:** `ipc_replace_smilies_keep_colons`   
+>**Type:** `Boolean`   
+>**Description:** _Keep colons around smilies when replacing. e.g. **:[b]K**noll:[/b]_  
+>**Default:** `true`   
+>  
+>**Name:** `ipc_replace_smilies_show_small_smilies`   
+>**Type:** `Boolean`   
+>**Description:** _Do not replace smilies that are shorter than or equal to the default height of the message._  
+>**Default:** `true`   
+>  
+>**Name:** `ipc_replace_smilies_style`   
+>**Type:** `String`   
+>**Description:** _CSS for replacement text._  
+>**Default:** `empty`  
   
-## Credits & Notes  
-    
-**_-- Marcel Kossin's notes: --_**  
-```  
-I (mkossin) often Dungeon Master on our Neverwinternights Servers called 'Bund der alten Reiche' (eng. 'Alliance of the old realms') at bundderaltenreiche.de (German Site) Often idling in our Channel I thought it might be Fun to have a script to dice. Since I found nothing for irssi I wrote this little piece of script. The script assumes, that if a 'd' for english dice is given it should print the output in English. On the other hand if a 'w' for German 'Würfel' is given it prints the output in German.  
+**_FAQ:_**  
   
-Usage.  
+<u>_How do I get a border like yours?_</u>   
   
-Anyone on the Channel kann ask '!roll' to toss the dice for him. He just has to say what dice he want to use. The notation should be well known from RP :-) Thus  
+Use this style to get it to look like mine:  
   
-Write: !roll (quantity of dice)d[or w for german users](sides on dice)  
-  
-Here are some examples  
-  
-!roll 2d20  
-!roll 3d6  
-  
-OK, I think you got it already :-)  
-  
-Write: !roll version  
-For Version Information  
-  
-Write: !roll help  
-For Information about how to use it  
+```css
+border: 1px dashed #888;  
+font-weight: bolder;  
+padding: 1px 3px;
 ```  
   
-**_-- Makaze's notes: --_**  
-```  
-[Changes in dice_concise:]  
+**_Images:_**  
   
-Features added:  
-  
-[ ] Can add bonuses to the roll. e.g. "!roll 3d6+10"  
-[ ] Output changed to one line only. e.g. "Makaze rolls the 3d6 and gets: 9 [4, 4, 1]"  
-[ ] Corrected English grammar.  
-[ ] Removed insults.  
-[ ] Cleaner code with fewer nested if statements and true case switches.  
-[ ] Errors call before the loop, saving clock cycles.  
-  
-Bugs fixed:  
-  
-[ ] Rolls within the correct range.*  
-  
-Edge cases added:  
-  
-[ ] Catch if rolling less than 1 dice.  
-[ ] Catch if dice or sides are above 100 instead of 99.  
-  
------------------------------------------  
-  
-* The original dice.pl rolled a number between 1 and ([number of sides] - 1) instead of using the full range. e.g. "!roll 1d6" would output 1 through 5, but never 6.  
-  
------------------------------------------  
-  
-Original script 'dice.pl' by mkossin.  
-  
-Updated and ported script 'dice_concise.js' by Makaze.  
-```
+![Preview](http://i.imgur.com/YS0Ng7v.png)
