@@ -1,4 +1,4 @@
-#### [`MakazeScriptOptions_Menu.user.js`](../../blob/master/MakazeScriptOptions_Menu.user.js)
+#### [`MakazeScriptOptions_Menu.user.js`](../blob/master/MakazeScriptOptions_Menu.user.js)
 ---
 
 Creates, edits and deletes options for my scripts.  
