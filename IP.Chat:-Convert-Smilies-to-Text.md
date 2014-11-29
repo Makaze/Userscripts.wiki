@@ -5,7 +5,7 @@ Changes images to text in IP.Chat.
   
 _**Options:**_  
   
->> **\*\*Use [`Makaze Scripts Options Menu`](Miscellaneous:-Makaze-Scripts-Options-Menu) to edit options.\*\***  
+>> **\*\*Use [`Makaze Scripts Options Menu`](./Miscellaneous:-Makaze-Scripts-Options-Menu) to edit options.\*\***  
   
 >**Name:** `ipc_replace_smilies_keep_colons`   
 >**Type:** `Boolean`   
