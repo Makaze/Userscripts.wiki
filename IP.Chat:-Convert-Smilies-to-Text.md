@@ -1,8 +1,11 @@
+#### [`IP.Chat_Convert_Smilies_to_Text.user.js`](../blob/master/IP.Chat_Convert_Smilies_to_Text.user.js)
+---
+
 Changes images to text in IP.Chat.  
   
 _**Options:**_  
   
->> **\*\*Use [`Makaze Scripts Options Menu`](http://serenesforest.net/forums/index.php?showtopic=46581&page=6#entry3034644) to edit options.\*\***  
+>> **\*\*Use [`Makaze Scripts Options Menu`](Miscellaneous:-Makaze-Scripts-Options-Menu) to edit options.\*\***  
   
 >**Name:** `ipc_replace_smilies_keep_colons`   
 >**Type:** `Boolean`   
