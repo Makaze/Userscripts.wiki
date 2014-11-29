@@ -1,10 +1,13 @@
+#### [``](../blob/master/)
+---
+
 A concise dice simulator for IP.Chat with an editable key.  
   
 **Syntax:** `!roll <quantity of dice>d<sides on dice>[<+-*/>modifier]` - e.g. `!roll 2d20`, `!roll 2d20*2+101`  
   
 _**Options:**_   
    
->> **\*\*Use [`Makaze Scripts Options Menu`](http://serenesforest.net/forums/index.php?showtopic=46581&page=6#entry3034644) to edit options.\*\***   
+>> **\*\*Use [`Makaze Scripts Options Menu`](./Miscellaneous:-Makaze-Scripts-Options-Menu) to edit options.\*\***   
   
 >**Name:** `dice_concise_key`  
 >**Type:** `String`  
