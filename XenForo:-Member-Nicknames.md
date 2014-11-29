@@ -1,3 +1,6 @@
+#### [`XenForo_Member_Nicknames.user.js`](../blob/master/XenForo_Member_Nicknames.user.js)
+---
+
 Adds an optional customized Nickname field to the profiles of members of your choice.  
   
 Click the `Nickname` button near the top of a user's `Member Card` or `Profile` to change their nickname.  
