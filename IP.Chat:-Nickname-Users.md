@@ -1,3 +1,6 @@
+#### [`IP.Chat_Nickname_Users.user.js`](../blob/master/IP.Chat_Nickname_Users.user.js)
+---
+
 Allows adding nicknames to users in IP.Chat.  
   
 **_Features:_**  
@@ -9,7 +12,7 @@ Allows adding nicknames to users in IP.Chat.
   
 _**Options:**_    
     
->> **\*\*Use [`Makaze Scripts Options Menu`](http://serenesforest.net/forums/index.php?showtopic=46581&page=6#entry3034644) to edit options.\*\***    
+>> **\*\*Use [`Makaze Scripts Options Menu`](./Miscellaneous:-Makaze-Scripts-Options-Menu) to edit options.\*\***    
   
 >Name: `ipc_nickname_list`   
 >Type: `Object`   
