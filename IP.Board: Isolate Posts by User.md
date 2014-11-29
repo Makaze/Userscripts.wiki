@@ -1,3 +1,6 @@
+#### [`IP.Board_Isolate_Posts_by_User.user.js`](../blob/master/IP.Board_Isolate_Posts_by_User.user.js)
+---
+
 Adds links to 'Who posted in' lists and posts to get all posts by that user in the thread.
 
 The 'Who posted in' list can be accessed by clicking the number of replies from the thread list.
