@@ -1,4 +1,4 @@
-#### [`GlobalVariableConstructor.user.js](../blob/master/GlobalVariableConstructor.user.js)
+#### [`GlobalVariableConstructor.user.js`](../blob/master/GlobalVariableConstructor.user.js)
 ---
 
 Creates, edits and deletes options for my scripts.  
