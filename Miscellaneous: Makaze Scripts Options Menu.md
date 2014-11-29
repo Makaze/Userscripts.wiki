@@ -1,3 +1,5 @@
+## [`MakazeScriptOptions_Menu.user.js`](../../blob/master/MakazeScriptOptions_Menu.user.js)
+
 Creates, edits and deletes options for my scripts.  
   
 Currently has no use with XenForo other than deleting options for scripts you do not want to use anymore.  
