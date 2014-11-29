@@ -1,4 +1,4 @@
-#### [`MakazeScriptOptions_Menu.user.js`](../blob/master/MakazeScriptOptions_Menu.user.js)
+#### [`GlobalVariableConstructor.user.js](../blob/master/GlobalVariableConstructor.user.js)
 ---
 
 Creates, edits and deletes options for my scripts.  
