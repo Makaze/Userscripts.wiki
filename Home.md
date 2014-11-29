@@ -1,3 +1,3 @@
 ## Welcome to the Userscripts wiki!
 
-This wiki contains the full documentation for Userscripts where available.
+This wiki contains full documentation for Userscripts (where available).
