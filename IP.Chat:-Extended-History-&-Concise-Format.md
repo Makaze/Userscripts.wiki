@@ -1,10 +1,13 @@
+#### [`IP.Chat_Extension.user.js`](../blob/master/IP.Chat_Extension.user.js)
+---
+
 Extends the IP.Chat message log to hold a maximum of 10,000 messages. The number is adjustable.  
   
 Optionally changes messages to output in a more concise line-by-line format.  
   
 **_Options:_**  
   
->> **\*\*Use [`Makaze Scripts Options Menu`](http://serenesforest.net/forums/index.php?showtopic=46581&page=6#entry3034644) to edit options.\*\***   
+>> **\*\*Use [`Makaze Scripts Options Menu`](./Miscellaneous:-Makaze-Scripts-Options-Menu) to edit options.\*\***   
   
 >**Name:** `ipc_extend_history`  
 >**Type:** `Boolean`  
