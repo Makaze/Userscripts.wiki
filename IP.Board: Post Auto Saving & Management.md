@@ -1,3 +1,6 @@
+#### [`IP.Board_Auto-Save_Posts.user.js`](../blob/master/IP.Board_Auto-Save_Posts.user.js)
+---
+
 Auto-saves your posts on the client side every fifteen seconds, ensuring that most of your posts will be saved in the event of a browser or system crash. Works independently from network activity, so it still works in Offline Mode.
 
 Saved posts can be managed and deleted using the Menu link below every auto-saving post field. The management menu has two folders which are stored in separate files by your browser.
