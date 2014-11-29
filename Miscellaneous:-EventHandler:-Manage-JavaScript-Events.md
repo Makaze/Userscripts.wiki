@@ -1,3 +1,5 @@
+Constructor/library to add, search through and remove event listeners. Supports adding and removing multiple types of events simultaneously.
+
 #### Notes
 
 This constructor can only handle events added using the constructor. It cannot be used to access listeners delegated through other means.
