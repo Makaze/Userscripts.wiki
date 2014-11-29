@@ -1,3 +1,6 @@
+#### [`XenForo_Plaintext_BBCode.user.js`](../blob/master/XenForo_Plaintext_BBCode.user.js)
+---
+
 Adds BBCode buttons to the Plaintext editor.  
 
 Works in profile comments as well posts.  
