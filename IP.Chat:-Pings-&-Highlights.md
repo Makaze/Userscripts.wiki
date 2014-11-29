@@ -1,3 +1,6 @@
+#### [`IP.Chat_Pings.user.js`](../blob/master/IP.Chat_Pings.user.js)
+---
+
 Adds IRC-style pings to IP.Chat, complete with audible bell.  
 
 **\*\*<u>Notice</u>: Certain characters need to be escaped or they will break pings. See below.\*\***  
@@ -23,7 +26,7 @@ Learn about Regular Expressions for more info.
   
 _**Options:**_   
    
->> **\*\*Use [`Makaze Scripts Options Menu`](http://serenesforest.net/forums/index.php?showtopic=46581&page=6#entry3034644) to edit options.\*\***   
+>> **\*\*Use [`Makaze Scripts Options Menu`](./Miscellaneous:-Makaze-Scripts-Options-Menu) to edit options.\*\***   
   
 >**Name:** `ipc_pings_script_delay`  
 >**Type:** `Number`  
