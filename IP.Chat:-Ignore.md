@@ -1,3 +1,6 @@
+#### [`IP.Chat_Ignore.user.js`](../blob/master/IP.Chat_Ignore.user.js)
+---
+
 Allows you to ignore users. Ignored users' messages will not appear in the chat.
 
 Ignore users by clicking their names and then clicking `Ignore All Chats` in the mod menu.
