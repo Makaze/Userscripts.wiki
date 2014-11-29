@@ -1,4 +1,4 @@
-#### [``](../blob/master/)
+#### [`dice_concise.user.js`](../blob/master/dice_concise.user.js)
 ---
 
 A concise dice simulator for IP.Chat with an editable key.  
