@@ -1,3 +1,6 @@
+#### [`IP.Chat_Logs.user.js`](../blob/master/IP.Chat_Logs.user.js)
+---
+
 **\*\*<u>Warning!</u>: Lag will grow as logs build up. If you are experiencing lag, copy your logs into a text file and delete them from the log viewing page. I experienced lag at 60% capacity. Your mileage may vary.\*\***
 
 Keeps and manages IRC-like logs for IP.Chat clients.
