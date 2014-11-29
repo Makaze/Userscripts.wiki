@@ -1,3 +1,6 @@
+#### [`XenForo_Message_Archiver.user.js`](../blob/master/XenForo_Message_Archiver.user.js)
+---
+
 Converts XenForo thread and conversation messages into text format for easy archiving.
 
 This script will cycle through each page of a Thread or Conversation and compile a text document containing all of the messages therein. When finished, it will output the entire document into a textarea that you can copy into a text editor of your choice.
