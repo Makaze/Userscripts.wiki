@@ -1,3 +1,6 @@
+#### [`XenForo_Expanded_Search_Results.user.js`](../blob/master/XenForo_Expanded_Search_Results.user.js)
+---
+
 Shows expanded posts in search results instead of snippets.
 
 Expansion is optional.  
