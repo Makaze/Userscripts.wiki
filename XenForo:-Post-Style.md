@@ -1,3 +1,6 @@
+#### [`XenForo_Post_Style.user.js`](../blob/master/XenForo_Post_Style.user.js)
+---
+
 **\*\*HTML is required for this script.\*\*​**  
   
 Wraps a post (or selected text on Plaintext) with a style of your choosing. Has an option to automatically apply to all posts. Similar to Auto-applying Macros, but much more advanced.  
