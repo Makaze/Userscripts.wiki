@@ -14,10 +14,10 @@ Adds customizable keyboard shortcuts to help quickly navigate the forum.
   
 **_Changing shortcuts:_**  
   
-* Click `Navigation Shortcuts` in the Account dropdown menu.  
-* Click `Capture` below the option you want to change.  
-* Press the shortcut you want to use. You may use combinations with `Ctrl`, `Shift`, `Alt`, and the `Command` key (for Apple users).  
-* Click `Submit` when the shortcut you want is displayed. Click `Save Changes` to finalize your decision.  
+1. Click `Navigation Shortcuts` in the Account dropdown menu.  
+2. Click `Capture` below the option you want to change.  
+3. Press the shortcut you want to use. You may use combinations with `Ctrl`, `Shift`, `Alt`, and the `Command` key (for Apple users).  
+4. Click `Submit` when the shortcut you want is displayed. Click `Save Changes` to finalize your decision.  
     
 **_Images:_**    
     
