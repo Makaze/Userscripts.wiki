@@ -1,15 +1,16 @@
 #### [`XenForo_Message_Archiver.user.js`](../blob/master/XenForo_Message_Archiver.user.js)
 ---
 
-Converts XenForo thread and conversation messages into text format for easy archiving.
+Converts XenForo thread and conversation messages into text format for easy archiving.  
 
-This script will cycle through each page of a Thread or Conversation and compile a text document containing all of the messages therein. When finished, it will output the entire document into a textarea that you can copy into a text editor of your choice.
+**_Use:_**  
 
-Click the `Export Messages` button in the Thread or Conversation Tools at the top of the page to begin retrieving an archive.
+1. Click the `Export Messages` button in the Thread or Conversation Tools at the top of the page to begin retrieving an archive. Messages from the current page and onward will be archived. This may take a few minutes.
+2. Wait for `Done!` to appear in the bottom right of the screen. Click it to show the archive.
+3. Copy and save the archive to a text file on your computer to save it permanently.
+4. Click the `Close` button in the bottom right of the screen to close.
 
-Save the archive to a text file to save it permanently.
-
-If the archive exceeds the maximum storage space for the domain, the script will provide the archive up to that point. Save the unfinished archive to a text file and click `Continue` to clear the current buffer and retrieve the rest of the archive.
+Archives are formatted for Markdown as of `2.0.0`. Use a Markdown reader such as [StackEdit](https://stackedit.io/editor) to see how it looks.  
   
 **_Images:_**  
   
