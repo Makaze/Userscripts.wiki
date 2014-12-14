@@ -17,4 +17,4 @@ If the archive exceeds the maximum storage space for the domain, the script will
 
 ![Thread](http://i.imgur.com/9bgb8vA.png)  
 
-![Export Dialog](http://i.imgur.com/tczLpQD.png)  
+![Export Dialog](http://i.imgur.com/21wNuVH.png)  
