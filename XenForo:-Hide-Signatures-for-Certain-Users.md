@@ -1,4 +1,4 @@
-#### [`XenForo_Block_Signatures.user.js`](../blob/master/XenForo_Block_Signatures.user.js)
+#### [`XenForo_Block_Signatures.user.js`](../blob/master/XenForo/XenForo_Block_Signatures.user.js)
 ---
 
 Adds a button to show and hide specific users' signatures.
