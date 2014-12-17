@@ -1,4 +1,4 @@
-#### [`XenForo_Plaintext_BBCode.user.js`](../blob/master/XenForo_Plaintext_BBCode.user.js)
+#### [`XenForo_Plaintext_BBCode.user.js`](../blob/master/XenForo/XenForo_Plaintext_BBCode.user.js)
 ---
 
 Adds BBCode buttons to the Plaintext editor.  
