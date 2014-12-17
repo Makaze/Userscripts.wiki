@@ -1,4 +1,4 @@
-#### [`GlobalVariableConstructor.user.js`](../blob/master/GlobalVariableConstructor.user.js)
+#### [`GlobalVariableConstructor.user.js`](../blob/master/Miscellaneous/GlobalVariableConstructor.user.js)
 ---
 
 Constructor/library to read and set globals from the content/userscript scope. Works in Google Chrome.
