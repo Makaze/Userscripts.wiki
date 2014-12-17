@@ -1,4 +1,4 @@
-#### [`IP.Board_Member_Nicknames.user.js`](../blob/master/IP.Board_Member_Nicknames.user.js)
+#### [`IP.Board_Member_Nicknames.user.js`](../blob/master/IP.Board/IP.Board_Member_Nicknames.user.js)
 ---
 
 Adds an optional customized Nickname field to the profiles of members of your choice. Nickname stays the same even if the member changes their username.
