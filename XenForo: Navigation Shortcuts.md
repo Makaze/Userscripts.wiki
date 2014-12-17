@@ -1,4 +1,4 @@
-#### [`XenForo_Navigation_Shortcuts.user.js`](../blob/master/XenForo_Navigation_Shortcuts.user.js)
+#### [`XenForo_Navigation_Shortcuts.user.js`](../blob/master/XenForo/XenForo_Navigation_Shortcuts.user.js)
 ---
 
 Adds customizable keyboard shortcuts to help quickly navigate the forum.  
