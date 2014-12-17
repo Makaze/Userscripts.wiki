@@ -7,7 +7,7 @@ A concise dice simulator for IP.Chat with an editable key.
   
 _**Options:**_   
    
->> **\*\*Use [`Makaze Scripts Options Menu`](./Miscellaneous:-Makaze-Scripts-Options-Menu) to edit options.\*\***   
+>> __\*\*Use [`Makaze Scripts Options Menu`](./Miscellaneous:-Makaze-Scripts-Options-Menu) to edit options.\*\*__   
   
 >**Name:** `dice_concise_key`  
 >**Type:** `String`  
