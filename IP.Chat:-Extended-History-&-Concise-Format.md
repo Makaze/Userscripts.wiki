@@ -1,4 +1,4 @@
-#### [`IP.Chat_Extension.user.js`](../blob/master/IP.Chat_Extension.user.js)
+#### [`IP.Chat_Extension.user.js`](../blob/master/IP.Chat/IP.Chat_Extension.user.js)
 ---
 
 Extends the IP.Chat message log to hold a maximum of 10,000 messages. The number is adjustable.  
