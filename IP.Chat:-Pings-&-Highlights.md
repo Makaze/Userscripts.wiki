@@ -1,9 +1,9 @@
-#### [`IP.Chat_Pings.user.js`](../blob/master/IP.Chat_Pings.user.js)
+#### [`IP.Chat_Pings.user.js`](../blob/master/IP.Chat/IP.Chat_Pings.user.js)
 ---
 
 Adds IRC-style pings to IP.Chat, complete with audible bell.  
 
-**\*\*<u>Notice</u>: Certain characters need to be escaped or they will break pings. See below.\*\***  
+__\*\*<u>Notice</u>: Certain characters need to be escaped or they will break pings. See below.\*\*__ 
   
 **_Full features:_**  
   
