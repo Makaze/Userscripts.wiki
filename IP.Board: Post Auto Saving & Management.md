@@ -1,4 +1,4 @@
-#### [`IP.Board_Auto-Save_Posts.user.js`](../blob/master/IP.Board_Auto-Save_Posts.user.js)
+#### [`IP.Board_Auto-Save_Posts.user.js`](../blob/master/IP.Board/IP.Board_Auto-Save_Posts.user.js)
 ---
 
 Auto-saves your posts on the client side every fifteen seconds, ensuring that most of your posts will be saved in the event of a browser or system crash. Works independently from network activity, so it still works in Offline Mode.
