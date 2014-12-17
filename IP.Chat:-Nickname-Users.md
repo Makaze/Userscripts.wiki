@@ -1,4 +1,4 @@
-#### [`IP.Chat_Nickname_Users.user.js`](../blob/master/IP.Chat_Nickname_Users.user.js)
+#### [`IP.Chat_Nickname_Users.user.js`](../blob/master/IP.Chat/IP.Chat_Nickname_Users.user.js)
 ---
 
 Allows adding nicknames to users in IP.Chat.  
