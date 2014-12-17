@@ -1,4 +1,4 @@
-#### [`IP.Board_Navigation_Shortcuts.user.js`](../blob/master/IP.Board_Navigation_Shortcuts.user.js)
+#### [`IP.Board_Navigation_Shortcuts.user.js`](../blob/master/IP.Board/IP.Board_Navigation_Shortcuts.user.js)
 ---
 
 Adds customizable keyboard shortcuts to help quickly navigate the forum.  
