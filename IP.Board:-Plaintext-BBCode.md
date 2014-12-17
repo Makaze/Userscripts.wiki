@@ -1,4 +1,4 @@
-#### [`IP.Board_Plaintext_BBCode.user.js`](../blob/master/IP.Board_Plaintext_BBCode.user.js)
+#### [`IP.Board_Plaintext_BBCode.user.js`](../blob/master/IP.Board/IP.Board_Plaintext_BBCode.user.js)
 ---
 
 Makes the BBCode buttons work on Plaintext mode.  
