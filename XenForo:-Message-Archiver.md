@@ -1,4 +1,4 @@
-#### [`XenForo_Message_Archiver.user.js`](../blob/master/XenForo_Message_Archiver.user.js)
+#### [`XenForo_Message_Archiver.user.js`](../blob/master/XenForo/XenForo_Message_Archiver.user.js)
 ---
 
 Converts XenForo thread and conversation messages into text format for easy archiving.  
