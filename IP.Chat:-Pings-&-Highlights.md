@@ -26,7 +26,7 @@ Learn about Regular Expressions for more info.
   
 _**Options:**_   
    
->> **\*\*Use [`Makaze Scripts Options Menu`](./Miscellaneous:-Makaze-Scripts-Options-Menu) to edit options.\*\***   
+>> __\*\*Use [`Makaze Scripts Options Menu`](./Miscellaneous:-Makaze-Scripts-Options-Menu) to edit options.\*\*__   
   
 >**Name:** `ipc_pings_script_delay`  
 >**Type:** `Number`  
