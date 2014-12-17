@@ -1,4 +1,4 @@
-#### [`XenForo_Auto-applying_Macros.user.js`](../blob/master/XenForo_Auto-applying_Macros.user.js)
+#### [`XenForo_Auto-applying_Macros.user.js`](../blob/master/XenForo/XenForo_Auto-applying_Macros.user.js)
 ---
 
 Adds an option to automatically add a Macro to post fields. Change settings from the Macros menu page.
