@@ -1,4 +1,4 @@
-#### [`XenForo_Avatar_Preview.user.js`](../blob/master/XenForo_Avatar_Preview.user.js)
+#### [`XenForo_Avatar_Preview.user.js`](../blob/master/XenForo/XenForo_Avatar_Preview.user.js)
 ---
 
 Generates a post preview for an avatar.
