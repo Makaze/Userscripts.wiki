@@ -1,4 +1,4 @@
-#### [`EventHandler.user.js`](../blob/master/EventHandler.user.js)
+#### [`EventHandler.user.js`](../blob/master/Miscellaneous/EventHandler.user.js)
 ---
 
 Constructor/library to add, search through and remove event listeners. Supports adding and removing multiple types of events simultaneously.
