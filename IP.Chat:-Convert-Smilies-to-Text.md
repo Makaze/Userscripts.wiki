@@ -1,4 +1,4 @@
-#### [`IP.Chat_Convert_Smilies_to_Text.user.js`](../blob/master/IP.Chat_Convert_Smilies_to_Text.user.js)
+#### [`IP.Chat_Convert_Smilies_to_Text.user.js`](../blob/master/IP.Chat/IP.Chat_Convert_Smilies_to_Text.user.js)
 ---
 
 Changes images to text in IP.Chat.  
