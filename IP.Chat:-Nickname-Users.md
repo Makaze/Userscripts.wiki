@@ -12,7 +12,7 @@ Allows adding nicknames to users in IP.Chat.
   
 _**Options:**_    
     
->> **\*\*Use [`Makaze Scripts Options Menu`](./Miscellaneous:-Makaze-Scripts-Options-Menu) to edit options.\*\***    
+>> __\*\*Use [`Makaze Scripts Options Menu`](./Miscellaneous:-Makaze-Scripts-Options-Menu) to edit options.\*\*__    
   
 >Name: `ipc_nickname_list`   
 >Type: `Object`   
