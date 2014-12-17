@@ -1,4 +1,4 @@
-#### [`XenForo_Isolate_Posts_by_User.user.js`](../blob/master/XenForo_Isolate_Posts_by_User.user.js)
+#### [`XenForo_Isolate_Posts_by_User.user.js`](../blob/master/XenForo/XenForo_Isolate_Posts_by_User.user.js)
 ---
 
 Adds a button to the Miniprofile that displays all of the user's posts in the thread.
