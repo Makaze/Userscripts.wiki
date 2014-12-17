@@ -1,4 +1,4 @@
-#### [`IP.Board_Isolate_Posts_by_User.user.js`](../blob/master/IP.Board_Isolate_Posts_by_User.user.js)
+#### [`IP.Board_Isolate_Posts_by_User.user.js`](../blob/master/IP.Board/IP.Board_Isolate_Posts_by_User.user.js)
 ---
 
 Adds links to `Who posted in` lists and posts to get all posts by that user in the thread.
