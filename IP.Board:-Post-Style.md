@@ -1,4 +1,4 @@
-#### [`IP.Board_Post_Style.user.js`](../blob/master/IP.Board_Post_Style.user.js)
+#### [`IP.Board_Post_Style.user.js`](../blob/master/IP.Board/IP.Board_Post_Style.user.js)
 ---
 
 Allows you to add a predefined post style to your posts in a variety of ways.  
