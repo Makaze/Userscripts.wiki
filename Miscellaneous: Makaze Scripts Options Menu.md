@@ -17,7 +17,7 @@ Currently has no use with XenForo other than deleting options for scripts you do
   
 **_Editing options:_**  
   
-**\*\*`Object` type options cannot be changed from this editor. Use their scripts instead.\*\***  
+__\*\*`Object` type options cannot be changed from this editor. Use their scripts instead.\*\*__  
   
 1. Select the option from the dropdown menu.  
 2. Change the option's `value`.  
