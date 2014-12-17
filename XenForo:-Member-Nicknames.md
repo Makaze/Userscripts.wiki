@@ -1,4 +1,4 @@
-#### [`XenForo_Member_Nicknames.user.js`](../blob/master/XenForo_Member_Nicknames.user.js)
+#### [`XenForo_Member_Nicknames.user.js`](../blob/master/XenForo/XenForo_Member_Nicknames.user.js)
 ---
 
 Adds an optional customized Nickname field to the profiles of members of your choice.  
