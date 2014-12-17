@@ -7,7 +7,7 @@ Optionally changes messages to output in a more concise line-by-line format.
   
 **_Options:_**  
   
->> **\*\*Use [`Makaze Scripts Options Menu`](./Miscellaneous:-Makaze-Scripts-Options-Menu) to edit options.\*\***   
+>> __\*\*Use [`Makaze Scripts Options Menu`](./Miscellaneous:-Makaze-Scripts-Options-Menu) to edit options.\*\*__   
   
 >**Name:** `ipc_extend_history`  
 >**Type:** `Boolean`  
