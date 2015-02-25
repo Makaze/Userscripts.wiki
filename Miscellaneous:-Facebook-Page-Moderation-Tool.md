@@ -8,7 +8,7 @@ Users can be added to a _`Ban Queue`_ via a button their in hover cards from any
 **_Adding to the queue:_**  
   
 1. Hover over a **Facebook** name to bring up their hovercard.  
-2. Click `Ban` in the bottom right of the hovercard. Users who are already queued will shows `Banned`. Click again to remove.
+2. Click `Ban` in the bottom right of the hovercard. Users who are already queued will show `Banned`. Click again to remove from queue.
   
 **_Executing bans:_**  
   
