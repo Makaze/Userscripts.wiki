@@ -24,6 +24,8 @@ Users can be added to a _`Ban Queue`_ via a button their in hover cards from any
   
 **_Images:_**  
   
+**Hovercard**  
 ![Hovercard](http://i.imgur.com/EfqGMBO.png)  
 
-![Page Menu](http://i.imgur.com/ZGMo5j2.png)
+**Page Menu**  
+![Page Menu](http://i.imgur.com/kLbh9uT.png)
