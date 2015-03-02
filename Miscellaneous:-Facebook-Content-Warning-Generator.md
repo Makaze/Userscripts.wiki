@@ -12,7 +12,7 @@ Adds a content warning generator dropdown for posts.
 1. Click the downwards arrow on the right of your Facebook Post options to open the menu.
 2. Choose the desired prefix from the dropdown menu. The default is `TW:`.
 3. Check the warning boxes that apply. (Some prefixes do not have warning boxes.)
-4. Enter desired custom text, if any.
+4. Enter extra/custom text, if any.
 5. Check or uncheck `Force "Show More"` as desired.
 6. Click `Prepend`.
 
