@@ -23,7 +23,7 @@ Adds a content warning generator dropdown for posts.
 
 ## Adding warnings
 
-You an add or edit the default warnings by modifying the comma separated list appearing on line 18 of the script. It looks like this:  
+You can add or edit the default warnings by modifying the comma separated list appearing on line 18 of the script. It looks like this:  
 
 ```javascript
 warnings = [
@@ -48,4 +48,4 @@ warnings = [
 ],
 ```
 
-Items in this list will show up as checkboxes in the generator menu.
+Items in this list will show up as checkboxes in the Generator menu.
